@@ -1,14 +1,14 @@
 
 ### Hexlet tests and linter status:
 
-[![Actions Status](https://github.com/koryaga1999-lub/frontend-project-44/actions/workflows/hexlet-check.yml/badge.svg)](https://github.com/koryaga1999-lub/frontend-project-44/actions)
+[![Actions Status](https://github.com/marmeladka3482-bit/frontend-project-44/actions/workflows/hexlet-check.yml/badge.svg)](https://github.com/marmeladka3482-bit/frontend-project-44/actions)
 
 ### SonarQube Cloud бейджи
-[![Quality Gate Status](https://sonarcloud.io/api/project_badges/measure?project=koryaga1999-lub_frontend-project-44&metric=alert_status)](https://sonarcloud.io/summary/new_code?id=koryaga1999-lub_frontend-project-44)
+[![Quality Gate Status](https://sonarcloud.io/api/project_badges/measure?project=marmeladka3482-bit_frontend-project-44&metric=alert_status)](https://sonarcloud.io/summary/new_code?id=marmeladka3482-bit_frontend-project-44)
 
-[![Quality gate](https://sonarcloud.io/api/project_badges/quality_gate?project=koryaga1999-lub_frontend-project-44)](https://sonarcloud.io/summary/new_code?id=koryaga1999-lub_frontend-project-44)
+[![Quality gate](https://sonarcloud.io/api/project_badges/quality_gate?project=marmeladka3482-bit_frontend-project-44)](https://sonarcloud.io/summary/new_code?id=marmeladka3482-bit_frontend-project-44)
 
-[![SonarQube Cloud](https://sonarcloud.io/images/project_badges/sonarcloud-light.svg)](https://sonarcloud.io/summary/new_code?id=koryaga1999-lub_frontend-project-44)
+[![SonarQube Cloud](https://sonarcloud.io/images/project_badges/sonarcloud-light.svg)](https://sonarcloud.io/summary/new_code?id=marmeladka3482-bit_frontend-project-44)
 
 ### Запись игры brain-even
 [![Запись игры brain-even](https://asciinema.org/a/yCruFmJUBkqE4dea)](https://asciinema.org/a/yCruFmJUBkqE4dea)
@@ -40,3 +40,4 @@ make install
 
 # Установить пакет глобально
 npm link
+.

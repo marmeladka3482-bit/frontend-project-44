@@ -1,7 +1,7 @@
 {
   "name": "@hexlet/code",
   "version": "1.0.0",
-  "description": "[![Actions Status](https://github.com/koryaga1999-lub/frontend-project-44/actions/workflows/hexlet-check.yml/badge.svg)](https://github.com/koryaga1999-lub/frontend-project-44/actions)",
+  "description": "[![Actions Status](https://github.com/marmeladka3482-bit/frontend-project-44/actions/workflows/hexlet-check.yml/badge.svg)](https://github.com/marmeladka3482-bit/frontend-project-44/actions)",
   "type": "module",
   "main": "index.js",
   "bin": {
@@ -14,15 +14,15 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/koryaga1999-lub/frontend-project-44.git"
+    "url": "git+https://github.com/marmeladka3482-bit/frontend-project-44.git"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "bugs": {
-    "url": "https://github.com/koryaga1999-lub/frontend-project-44/issues"
+    "url": "https://github.com/marmeladka3482-bit/frontend-project-44/issues"
   },
-  "homepage": "https://github.com/koryaga1999-lub/frontend-project-44#readme",
+  "homepage": "https://github.com/marmeladka3482-bit/frontend-project-44#readme",
   "dependencies": {
     "readline-sync": "^1.4.10"
   },
